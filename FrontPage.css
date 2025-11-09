@@ -1,0 +1,95 @@
+/* src/styles/FrontPage.css */
+
+.frontpage-container {
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.user-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #222;
+  border-radius: 5px;
+  padding: 0.75rem 1rem;
+}
+
+.input-group .icon {
+  color: #f96329; /* orange color similar to image frame */
+  margin-right: 0.75rem;
+  font-size: 1.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+input::placeholder {
+  color: #bbb;
+}
+
+.submit-btn {
+  background-color: #f96329;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #e5531a;
+}
+
+.submit-icon {
+  font-size: 1.2rem;
+}
+
+/* Responsive media queries */
+@media (max-width: 480px) {
+  .frontpage-container {
+    padding: 2rem 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .user-form {
+    max-width: 100%;
+  }
+}
